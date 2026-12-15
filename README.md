@@ -59,8 +59,8 @@ python src/torch_mlp.py 10; python src/gp_surrogate.py 2000 12; python src/analy
 - **Original notebook (Mar–Jun 2025):** written by Ansh Shah for NANOx81 lab 3 (instructor: Prof. Shyue Ping Ong). `src/featurize_original.py` and
   `src/reproduce_original.py` reproduce it as written, bugs included, for comparison.
 - **Extension (Dec 2026):** the bug fixes, new models, Bayesian optimization, GP surrogate, residual analysis,
-  figures, and this README were developed using **Claude (Anthropic)**, an AI coding assistant, under
-  Ansh Shah's direction. Ansh set the goals and reviewed the results.
+  figures, and this README were developed with help from **Claude (Anthropic)**, an AI coding assistant,
+  under Ansh Shah's direction. Ansh set the goals and reviewed the results.
 - All numbers in this README come from the logs and JSON files in `results/`.
 
 ## References
