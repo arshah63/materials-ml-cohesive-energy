@@ -45,23 +45,22 @@ python src/torch_mlp.py 10; python src/gp_surrogate.py 2000 12; python src/analy
 
 ## Data sources and license
 - **Training/test compounds and cohesive energies** were provided as course files for NANOx81 (Data Science in
-  Materials Science, UC San Diego). The IDs show where the entries come from:
+  Materials Science, UC San Diego), taught by Prof. Shyue Ping Ong. The IDs show where the entries come from:
   - `matpes-20240214_…` IDs: the **MatPES** dataset (Materials Virtual Lab, UC San Diego, and the Materials Project),
     released under the BSD-3-Clause license (https://github.com/materialyzeai/matpes).
   - `mp-…` IDs: the **Materials Project** database (https://materialsproject.org).
   - The cohesive-energy labels and the train/test split were prepared by the course, not by me.
-- **`element_properties.csv`** was also provided by the course; its original source is not identified here.
 - **Elemental properties used as features** (atomic number, mass, radii, ionization energy, electron affinity,
   electronegativity, melting/boiling points) come from **pymatgen**'s periodic-table data.
 - The data is redistributed here for reproducibility. All credit for the underlying DFT calculations belongs to
   the MatPES and Materials Project teams. Please cite them (below) if you use it.
 
 ## Authorship and AI-assistance disclosure
-- **Original notebook (Mar–Jun 2025):** written by Ansh Shah for NANOx81 lab 3. `src/featurize_original.py` and
+- **Original notebook (Mar–Jun 2025):** written by Ansh Shah for NANOx81 lab 3 (instructor: Prof. Shyue Ping Ong). `src/featurize_original.py` and
   `src/reproduce_original.py` reproduce it as written, bugs included, for comparison.
 - **Extension (Dec 2026):** the bug fixes, new models, Bayesian optimization, GP surrogate, residual analysis,
-  figures, and this README were written with substantial help from **Claude (Anthropic)**, an AI assistant,
-  working under Ansh Shah's direction. Ansh chose the goals and reviewed the results.
+  figures, and this README were developed using **Claude (Anthropic)**, an AI coding assistant, under
+  Ansh Shah's direction. Ansh set the goals and reviewed the results.
 - All numbers in this README come from the logs and JSON files in `results/`.
 
 ## References
