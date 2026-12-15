@@ -42,3 +42,46 @@ pip install pymatgen pandas scikit-learn lightgbm xgboost optuna torch pyarrow m
 Data is included in data/. Then:
 python src/build_features.py; python src/reproduce_original.py; python src/models_classic.py extended 30
 python src/torch_mlp.py 10; python src/gp_surrogate.py 2000 12; python src/analysis.py
+
+## Data sources and license
+- **Training/test compounds and cohesive energies** were provided as course files for NANOx81 (Data Science in
+  Materials Science, UC San Diego). The IDs show where the entries come from:
+  - `matpes-20240214_…` IDs: the **MatPES** dataset (Materials Virtual Lab, UC San Diego, and the Materials Project),
+    released under the BSD-3-Clause license (https://github.com/materialyzeai/matpes).
+  - `mp-…` IDs: the **Materials Project** database (https://materialsproject.org).
+  - The cohesive-energy labels and the train/test split were prepared by the course, not by me.
+- **`element_properties.csv`** was also provided by the course; its original source is not identified here.
+- **Elemental properties used as features** (atomic number, mass, radii, ionization energy, electron affinity,
+  electronegativity, melting/boiling points) come from **pymatgen**'s periodic-table data.
+- The data is redistributed here for reproducibility. All credit for the underlying DFT calculations belongs to
+  the MatPES and Materials Project teams. Please cite them (below) if you use it.
+
+## Authorship and AI-assistance disclosure
+- **Original notebook (Mar–Jun 2025):** written by Ansh Shah for NANOx81 lab 3. `src/featurize_original.py` and
+  `src/reproduce_original.py` reproduce it as written, bugs included, for comparison.
+- **Extension (Dec 2026):** the bug fixes, new models, Bayesian optimization, GP surrogate, residual analysis,
+  figures, and this README were written with substantial help from **Claude (Anthropic)**, an AI assistant,
+  working under Ansh Shah's direction. Ansh chose the goals and reviewed the results.
+- All numbers in this README come from the logs and JSON files in `results/`.
+
+## References
+**Data**
+- A. D. Kaplan, R. Liu, J. Qi, T. W. Ko, B. Deng, J. Riebesell, G. Ceder, K. A. Persson, S. P. Ong,
+  "A Foundational Potential Energy Surface Dataset for Materials," arXiv:2503.04070 (2025).
+  https://doi.org/10.48550/arXiv.2503.04070
+- A. Jain, S. P. Ong, G. Hautier, W. Chen, W. D. Richards, S. Dacek, S. Cholia, D. Gunter, D. Skinner, G. Ceder,
+  K. A. Persson, "Commentary: The Materials Project," APL Materials 1, 011002 (2013). https://doi.org/10.1063/1.4812323
+
+**Software**
+- pymatgen: S. P. Ong et al., Computational Materials Science 68, 314–319 (2013). https://doi.org/10.1016/j.commatsci.2012.10.028
+- scikit-learn: F. Pedregosa et al., Journal of Machine Learning Research 12, 2825–2830 (2011).
+- PyTorch: A. Paszke et al., Advances in Neural Information Processing Systems 32 (2019).
+- LightGBM: G. Ke et al., Advances in Neural Information Processing Systems 30 (2017).
+- XGBoost: T. Chen, C. Guestrin, Proc. 22nd ACM SIGKDD, 785–794 (2016).
+- Optuna: T. Akiba, S. Sano, T. Yanase, T. Ohta, M. Koyama, Proc. 25th ACM SIGKDD, 2623–2631 (2019).
+- TPE sampler: J. Bergstra, R. Bardenet, Y. Bengio, B. Kégl, Advances in Neural Information Processing Systems 24 (2011).
+- NumPy: C. R. Harris et al., Nature 585, 357–362 (2020).
+- SciPy: P. Virtanen et al., Nature Methods 17, 261–272 (2020).
+- pandas: W. McKinney, Proc. 9th Python in Science Conference, 56–61 (2010).
+- Matplotlib: J. D. Hunter, Computing in Science & Engineering 9, 90–95 (2007).
+- seaborn: M. L. Waskom, Journal of Open Source Software 6, 3021 (2021).
