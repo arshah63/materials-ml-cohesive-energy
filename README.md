@@ -39,6 +39,6 @@ compounds are wrong (Spearman 0.03). Exact GPs are O(n³), so it was limited to 
 
 ## Run
 pip install pymatgen pandas scikit-learn lightgbm xgboost optuna torch pyarrow matplotlib
-Put the 3 CSVs in data/, then:
+Data is included in data/. Then:
 python src/build_features.py; python src/reproduce_original.py; python src/models_classic.py extended 30
 python src/torch_mlp.py 10; python src/gp_surrogate.py 2000 12; python src/analysis.py
