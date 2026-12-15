@@ -1,0 +1,38 @@
+extended train (48317, 71) val (12080, 71)
+mean_baseline {'val_r2': -0.0002, 'val_mae': 1.0587, 'val_mse': 1.7035, 'val_rmse': 1.3052}
+linear {'val_r2': 0.8137, 'val_mae': 0.421, 'val_mse': 0.3173, 'val_rmse': 0.5633}
+ridge {'val_r2': 0.8137, 'val_mae': 0.421, 'val_mse': 0.3173, 'val_rmse': 0.5633, 'alpha': 0.3162}
+random_forest {'val_r2': 0.9356, 'val_mae': 0.2044, 'val_mse': 0.1097, 'val_rmse': 0.3312, 'fit_s': 75.3977}
+xgboost {'val_r2': 0.9476, 'val_mae': 0.1721, 'val_mse': 0.0893, 'val_rmse': 0.2988, 'fit_s': 23.6099}
+lightgbm_default {'val_r2': 0.9402, 'val_mae': 0.2036, 'val_mse': 0.1019, 'val_rmse': 0.3192}
+  trial  0 cv_mae=0.2165 best=0.2165
+  trial  1 cv_mae=0.1868 best=0.1868
+  trial  2 cv_mae=0.2436 best=0.1868
+  trial  3 cv_mae=0.2299 best=0.1868
+  trial  4 cv_mae=0.2033 best=0.1868
+  trial  5 cv_mae=0.2069 best=0.1868
+  trial  6 cv_mae=0.2130 best=0.1868
+  trial  7 cv_mae=0.2037 best=0.1868
+  trial  8 cv_mae=0.2902 best=0.1868
+  trial  9 cv_mae=0.2049 best=0.1868
+  trial 10 cv_mae=0.1985 best=0.1868
+  trial 11 cv_mae=0.2104 best=0.1868
+  trial 12 cv_mae=0.1855 best=0.1855
+  trial 13 cv_mae=0.1844 best=0.1844
+  trial 14 cv_mae=0.1878 best=0.1844
+  trial 15 cv_mae=0.1837 best=0.1837
+  trial 16 cv_mae=0.1914 best=0.1837
+  trial 17 cv_mae=0.1875 best=0.1837
+  trial 18 cv_mae=0.1826 best=0.1826
+  trial 19 cv_mae=0.1831 best=0.1826
+  trial 20 cv_mae=0.1857 best=0.1826
+  trial 21 cv_mae=0.1814 best=0.1814
+  trial 22 cv_mae=0.1844 best=0.1814
+  trial 23 cv_mae=0.1827 best=0.1814
+  trial 24 cv_mae=0.1804 best=0.1804
+  trial 25 cv_mae=0.1806 best=0.1804
+  trial 26 cv_mae=0.1823 best=0.1804
+  trial 27 cv_mae=0.1846 best=0.1804
+  trial 28 cv_mae=0.1838 best=0.1804
+  trial 29 cv_mae=0.1817 best=0.1804
+lightgbm_bayesopt {'val_r2': 0.9499, 'val_mae': 0.1676, 'val_mse': 0.0854, 'val_rmse': 0.2922, 'cv_mae': 0.1804, 'n_trials': 30, 'search_s': 1963.0608, 'params': {'n_estimators': 2930, 'learning_rate': 0.014633961160499075, 'num_leaves': 186, 'min_child_samples': 14, 'subsample': 0.9637035340494734, 'colsample_bytree': 0.47743015118780785, 'reg_lambda': 0.16772546066691765}}

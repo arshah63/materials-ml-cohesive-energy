@@ -1,0 +1,6 @@
+# Class dataset is not redistributed: put the 3 CSVs in data/ to run
+data/
+*.parquet
+*.npy
+*.pt
+__pycache__/

@@ -1,0 +1,81 @@
+{
+  "best_model": "pytorch_mlp",
+  "robust_sigma": 0.14609331009711948,
+  "n_val": 12080,
+  "n_flagged_4sigma": 404,
+  "pct_flagged": 3.3443708609271523,
+  "share_of_abs_error_from_flagged": 0.23377384127461823,
+  "val_mae_without_flagged": 0.1274076759063482,
+  "n_val_positive_energy": 1,
+  "pct_positive_energy_flagged": 100.0,
+  "pct_negative_energy_flagged": 3.336368904710655,
+  "worst_elements": [
+    {
+      "element": "Tb",
+      "mae": 0.303,
+      "n": 219
+    },
+    {
+      "element": "Tc",
+      "mae": 0.295,
+      "n": 118
+    },
+    {
+      "element": "Re",
+      "mae": 0.289,
+      "n": 158
+    },
+    {
+      "element": "Pa",
+      "mae": 0.277,
+      "n": 64
+    },
+    {
+      "element": "Be",
+      "mae": 0.246,
+      "n": 111
+    },
+    {
+      "element": "Hf",
+      "mae": 0.241,
+      "n": 257
+    },
+    {
+      "element": "Sm",
+      "mae": 0.231,
+      "n": 270
+    },
+    {
+      "element": "Zr",
+      "mae": 0.226,
+      "n": 352
+    }
+  ],
+  "best_elements": [
+    {
+      "element": "Mn",
+      "mae": 0.117,
+      "n": 777
+    },
+    {
+      "element": "Pm",
+      "mae": 0.116,
+      "n": 70
+    },
+    {
+      "element": "Ho",
+      "mae": 0.114,
+      "n": 190
+    },
+    {
+      "element": "Cs",
+      "mae": 0.112,
+      "n": 436
+    },
+    {
+      "element": "Rb",
+      "mae": 0.11,
+      "n": 446
+    }
+  ]
+}
